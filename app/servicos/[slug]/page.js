@@ -63,7 +63,7 @@ export default async function ServicoPage({ params }) {
           <img
             src={s.imagem}
             alt={`${s.nome} sob medida — Alfa Marcenaria, Itabirito/MG`}
-            className="w-full max-h-[28rem] object-cover rounded-xl shadow-sm mt-6"
+            className="w-full max-h-[36rem] object-contain bg-wood-50 rounded-xl shadow-sm mt-6"
             width={768}
             height={448}
           />
