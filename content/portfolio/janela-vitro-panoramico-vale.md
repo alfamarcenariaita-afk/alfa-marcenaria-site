@@ -1,6 +1,6 @@
 ---
 titulo: Janela vitrô panorâmico com vista para o vale
-imagem: /images/uploads/janela-vitro-panoramico-vale.jpg
+imagem: /images/uploads/janela-vitro-panoramico-vale-1600x900.jpg
 categoria: Janelas
 ---
 
