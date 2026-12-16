@@ -1,6 +1,6 @@
 ---
 titulo: Janela veneziana em madeira
-imagem: /images/uploads/janela-veneziana-vitro-original.jpg
+imagem: /images/uploads/janela-veneziana-vitro-inteira.jpg
 categoria: Janelas
 ---
 
