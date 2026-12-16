@@ -6,7 +6,7 @@ endereco: Rua Joaquim Augusto França, 358 – Bairro São José, Itabirito/MG
 enderecoRua: Rua Joaquim Augusto França, 358 – Bairro São José
 mapaBusca: Rua Joaquim Augusto França, 358, São José, Itabirito, MG, Brasil
 instagram: "@alfamarcenaria_ita"
-horario: Segunda a sexta, 8h às 18h
+horario: Segunda a quinta, 7h às 17h; sexta, 7h às 16h
 ---
 
 Peça seu orçamento por WhatsApp ou telefone.
