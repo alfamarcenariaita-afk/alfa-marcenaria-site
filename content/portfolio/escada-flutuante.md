@@ -1,7 +1,6 @@
 ---
-titulo: Escada flutuante com corrimão em madeira
+titulo: Escada flutuante com guarda-corpo de vidro
 imagem: /images/uploads/escada-flutuante-madeira-1600x900.jpg
-categoria: Corrimãos
+categoria: Escadas
 ---
-
-Degraus e corrimão em madeira maciça, escada flutuante com guarda-corpo de vidro, residência em Itabirito/MG.
+Degraus em madeira maciça, escada flutuante com guarda-corpo de vidro, residência em Itabirito/MG.
