@@ -1,6 +1,6 @@
 ---
 titulo: Escada flutuante com corrimão em madeira
-imagem: /images/uploads/escada-flutuante-madeira.jpg
+imagem: /images/uploads/escada-flutuante-madeira-1600x900.jpg
 categoria: Corrimãos
 ---
 
