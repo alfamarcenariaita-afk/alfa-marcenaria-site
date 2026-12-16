@@ -9,7 +9,7 @@ export const metadata = construirMetadata({
   descricao:
     "Conheça a história da Alfa Marcenaria, em Itabirito/MG: mais de 20 anos de experiência do sócio André, acabamento cuidadoso, prazo enxuto e pós-venda.",
   caminho: "/sobre",
-  imagem: "/images/uploads/equipe-alfa-marcenaria.jpg",
+  imagem: "/images/uploads/equipe-alfa-studio-v2.jpg",
 });
 
 export default function SobrePage() {
