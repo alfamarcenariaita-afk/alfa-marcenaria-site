@@ -1,6 +1,6 @@
 ---
 titulo: Portas de correr com vitrô e venezianas
-imagem: /images/uploads/porta-sanfonada-vidro-veneziana.jpg
+imagem: /images/uploads/porta-sanfonada-vidro-veneziana-1600x900.jpg
 categoria: Portas
 ---
 
