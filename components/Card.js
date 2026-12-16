@@ -4,7 +4,7 @@ import Link from "next/link";
 // ajudam o Google a descobrir e entender as paginas de servico).
 export default function Card({ imagem, titulo, categoria, descricaoHtml, href }) {
   return (
-    <div className="rounded-xl overflow-hidden border border-wood-100 bg-white shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-[box-shadow,transform] duration-200">
+    <div className="rounded-xl overflow-hidden border border-wood-100 bg-white shadow-sm hover:shadow-md transition-[box-shadow,transform] duration-200">
       {imagem && (
         <img
           src={imagem}
