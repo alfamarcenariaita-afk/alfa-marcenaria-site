@@ -9,7 +9,7 @@ export default function Card({ imagem, titulo, categoria, descricaoHtml, href })
         <img
           src={imagem}
           alt={`${titulo} — Alfa Marcenaria, marcenaria sob medida em Itabirito/MG`}
-          className="w-full h-48 object-cover"
+          className="w-full h-72 object-contain bg-wood-50
           width={400}
           height={192}
           loading="lazy"
