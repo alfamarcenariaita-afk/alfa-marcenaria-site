@@ -1,6 +1,6 @@
 ---
 titulo: Porta Almofada Reta com Vitrô
-imagem: /images/uploads/porta-almofada-vitro-nova-1600x900.jpg
+imagem: /images/uploads/porta-almofada-reta-vitro-servico.jpg
 categoria: Portas
 ---
 Porta  em madeira maciça, entrada de residência com fachada
