@@ -1,6 +1,6 @@
 ---
 titulo: Porta de varanda com folhas venezianas
-imagem: /images/uploads/porta-varanda-veneziana-banco.jpg
+imagem: /images/uploads/porta-varanda-veneziana-banco-1600x900.jpg
 categoria: Portas
 ---
 
