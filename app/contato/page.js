@@ -12,7 +12,7 @@ import MapaAlfa from "../../components/MapaAlfa";
 export const metadata = construirMetadata({
   titulo: "Contato e orçamento de marcenaria em Itabirito/MG",
   descricao:
-    "Peça seu orçamento de marcenaria sob medida por WhatsApp ou telefone. Alfa Marcenaria: Rua Joaquim Augusto França, 358, São José, Itabirito/MG. Segunda a sexta, 8h às 18h.",
+    "Peça seu orçamento de marcenaria sob medida por WhatsApp ou telefone. Alfa Marcenaria: Rua Joaquim Augusto França, 358, São José, Itabirito/MG. Segunda a quinta, 7h às 17h; sexta, 7h às 16h.",
   caminho: "/contato",
 });
 
