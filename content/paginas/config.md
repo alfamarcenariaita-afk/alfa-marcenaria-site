@@ -34,7 +34,7 @@ faq:
     resposta: A Alfa atende Itabirito e região. Vale confirmar a distância da sua
       obra na conversa pelo WhatsApp.
   - pergunta: A Alfa Marcenaria faz a instalação? E o pós-venda?
-    resposta: "Sim. A Alfa acompanha a obra até o final e segue disponível no
+    resposta: "A Alfa acompanha a obra e confere as medidas, mas não faz instalação própria — a instalação fica com a equipe da sua obra. e segue disponível no
       pós-venda: não é só entregar a peça e sumir."
   - pergunta: Preciso ir até a marcenaria para pedir orçamento?
     resposta: Não necessariamente. Dá para mandar a medida do vão e fotos por
