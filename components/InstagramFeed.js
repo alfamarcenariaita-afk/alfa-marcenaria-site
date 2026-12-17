@@ -1,71 +1,70 @@
-// components/InstagramFeed.js — busca os ultimos posts do Instagram direto na API oficial
-// da Meta (graph.instagram.com), sem banco de dados: o fetch do Next.js ja cacheia por 1h
-// (next.revalidate), igual ao padrao ja usado no site do Atacado Optico (skill a-instagram-feed),
-// so que aqui sem tabela/edge function porque esse site nao tem banco.
-// Se INSTAGRAM_ACCESS_TOKEN nao existir ou a API falhar, a secao simplesmente nao aparece
-// (nunca quebra a pagina por causa do Instagram estar fora do ar).
+// components/InstagramFeed.js — secao estatica do Instagram.
+// Usa imagens ja existentes no site, sem chave/token e sem chamada externa,
+// para a secao sempre aparecer no final da pagina inicial, antes do rodape.
 
-// pega alguns a mais que o necessario porque Reels/video as vezes vem sem thumbnail_url
-// (a API devolve o post, so nao devolve imagem pra mostrar) — filtra esses fora em vez de
-// deixar um quadrado preto/quebrado no meio da grade.
-async function buscarPosts() {
-  const token = process.env.INSTAGRAM_ACCESS_TOKEN;
-  if (!token) return [];
-  try {
-    const resposta = await fetch(
-      `https://graph.instagram.com/v23.0/me/media?fields=id,caption,media_type,media_url,thumbnail_url,permalink&limit=12&access_token=${token}`,
-      { next: { revalidate: 3600 } }
-    );
-    if (!resposta.ok) return [];
-    const dados = await resposta.json();
-    const posts = dados.data || [];
-    return posts
-      .map((post) => ({
-        ...post,
-        imagemExibida: post.media_type === "VIDEO" ? post.thumbnail_url : post.media_url,
-      }))
-      .filter((post) => Boolean(post.imagemExibida))
-      .slice(0, 6);
-  } catch (e) {
-    return [];
-  }
-}
+const PERFIL_INSTAGRAM = 'https://instagram.com/alfamarcenaria_ita';
 
-export default async function InstagramFeed() {
-  const posts = await buscarPosts();
-  if (posts.length === 0) return null;
+const FOTOS = [
+  {
+    src: '/images/uploads/casa-alto-padrao-site.jpg',
+    alt: 'Casa de alto padrão com marcenaria da Alfa',
+  },
+  {
+    src: '/images/uploads/porta-ripada-painel-integrado-1600x900.jpg',
+    alt: 'Porta ripada de madeira com painel integrado',
+  },
+  {
+    src: '/images/uploads/escada-flutuante-madeira-1600x900.jpg',
+    alt: 'Escada flutuante de madeira',
+  },
+  {
+    src: '/images/uploads/catalogo-janela-veneziana.jpg',
+    alt: 'Janela veneziana de madeira',
+  },
+];
 
+export default function InstagramFeed() {
   return (
-    <section className="max-w-5xl mx-auto px-4 py-12">
-      <h2 className="font-serif text-2xl font-bold mb-6 text-center text-wood-900">
-        Direto do Instagram
-      </h2>
-      <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-3">
-        {posts.map((post) => (
+    <section aria-labelledby="instagram-titulo" className="bg-[#F8F3EC]">
+      <div className="mx-auto max-w-6xl px-4 py-14 sm:py-16">
+        <p className="text-center text-sm font-semibold uppercase tracking-widest text-gold-700">
+          @alfamarcenaria_ita
+        </p>
+        <h2
+          id="instagram-titulo"
+          className="mt-2 text-center font-serif text-3xl font-bold text-wood-900 sm:text-4xl"
+        >
+          Acompanhe a Alfa no Instagram
+        </h2>
+        <div className="mt-8 grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4">
+          {FOTOS.map((foto) => (
+            <a
+              key={foto.src}
+              href={PERFIL_INSTAGRAM}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label={`Ver ${foto.alt} no Instagram da Alfa`}
+              className="group block overflow-hidden rounded-xl border border-wood-100 bg-white shadow-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-700 focus-visible:ring-offset-2"
+            >
+              <img
+                src={foto.src}
+                alt={foto.alt}
+                loading="lazy"
+                className="aspect-square h-full w-full object-cover transition duration-300 group-hover:scale-105"
+              />
+            </a>
+          ))}
+        </div>
+        <div className="mt-8 text-center">
           <a
-            key={post.id}
-            href={post.permalink}
+            href={PERFIL_INSTAGRAM}
             target="_blank"
             rel="noopener noreferrer"
-            className="block rounded-lg overflow-hidden border border-wood-100 hover:opacity-90 transition-opacity"
+            className="font-semibold text-gold-700 hover:underline"
           >
-            <img
-              src={post.imagemExibida}
-              alt={post.caption ? post.caption.slice(0, 80) : "Post do Instagram da Alfa Marcenaria"}
-              className="w-full aspect-square object-cover"
-            />
+            Ver mais no Instagram →
           </a>
-        ))}
-      </div>
-      <div className="text-center mt-6">
-        <a
-          href="https://instagram.com/alfamarcenaria_ita"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="text-gold-700 font-semibold hover:underline"
-        >
-          Ver mais no Instagram →
-        </a>
+        </div>
       </div>
     </section>
   );
