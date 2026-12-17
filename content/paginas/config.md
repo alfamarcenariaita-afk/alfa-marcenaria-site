@@ -10,7 +10,7 @@ selos:
   - titulo: 20+ anos de experiência
     texto: know-how do sócio André no setor de marcenaria
   - titulo: Acompanhamento até o fim
-    texto: da medição à instalação, sem sumir no meio da obra
+    texto: da medição à entrega, sem sumir no meio da obra
   - titulo: Pós-venda incluso
     texto: suporte depois da entrega, não só até o pagamento
 seoTituloHome: ""
@@ -33,7 +33,7 @@ faq:
   - pergunta: A Alfa Marcenaria atende fora de Itabirito?
     resposta: A Alfa atende Itabirito e região. Vale confirmar a distância da sua
       obra na conversa pelo WhatsApp.
-  - pergunta: A Alfa Marcenaria acompanha a instalação e oferece pós-venda?
+  - pergunta: A Alfa Marcenaria faz a instalação? E o pós-venda?
     resposta: "Sim. A Alfa acompanha a obra até o final e segue disponível no
       pós-venda: não é só entregar a peça e sumir."
   - pergunta: Preciso ir até a marcenaria para pedir orçamento?
