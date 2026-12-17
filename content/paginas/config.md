@@ -4,7 +4,7 @@ logo: /logo.png
 corEscura: "#251A11"
 corDestaque: "#B0824A"
 corFundo: "#F8F3EC"
-bannerImagem: /images/uploads/whatsapp-image-2026-12-15-at-13.25.11.jpeg
+bannerImagem: /images/uploads/casa-alto-padrao-site.jpg
 bannerEscurecer: 70
 selos:
   - titulo: 20+ anos de experiência
