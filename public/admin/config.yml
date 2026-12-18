@@ -48,7 +48,14 @@ collections:
           - { label: Título, name: titulo, widget: string }
           - { label: Foto da equipe, name: imagem, widget: image, required: false }
           - { label: Texto, name: body, widget: markdown }
-      - name: contato
+      - name: ouro-preto
+      label: Ouro Preto
+      file: content/paginas/ouro-preto.md
+      fields:
+        - { label: Título, name: titulo, widget: string }
+        - { label: Foto, name: imagem, widget: image, required: false }
+        - { label: Texto, name: body, widget: markdown }
+    - name: contato
         label: Contato
         file: content/paginas/contato.md
         fields:
