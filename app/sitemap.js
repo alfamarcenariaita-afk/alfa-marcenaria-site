@@ -13,6 +13,7 @@ export default async function sitemap() {
     { caminho: "/sobre", prioridade: 0.6 },
     { caminho: "/blog", prioridade: 0.7 },
     { caminho: "/contato", prioridade: 0.8 },
+    { caminho: "/ouro-preto", prioridade: 0.7 },
     ...(temClientes ? [{ caminho: "/depoimentos", prioridade: 0.6 }] : []),
   ].map((p) => ({ url: siteConfig.url + p.caminho, priority: p.prioridade }));
 
