@@ -37,6 +37,7 @@ export default async function Footer() {
               {l.label}
             </Link>
           ))}
+        <Link href="/ouro-preto" className="text-wood-200 hover:text-gold-500 hover:underline transition-colors">Ouro Preto</Link>
         </nav>
         <MapaAlfa busca={contato.mapaBusca} logo={logo} nome={nomeSite} className="h-48 sm:h-full sm:min-h-[12rem]" />
       </div>
